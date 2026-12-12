@@ -33,7 +33,7 @@ Throughout the course, I used generative AI, including Gemini in Google Colab, t
 | Project 7 | Chapter 16 | Natural Language Processing – SMS Spam Classification | [Open in Colab](https://colab.research.google.com/drive/13mbzERiuIFmUF5R5v02kLhTm9NP4orjp) |
 
 ## Link to the Project Notebooks:<br>
-[Link to Projects on Google Drive – AI_For_Business](https://drive.google.com/drive/folders/1OIW5HON19hMHxZtyTtAnmbniyLthcUDh)<br>
+[Link to Projects on Google Drive – AI_For_Business](https://drive.google.com/drive/folders/1OIW5HON19hMHxZtyTtAnmbniyLthcUDh?usp=sharing)<br>
 
 ## Tools and Technologies<br>
 Python · Google Colab · Scikit-learn · NumPy · pandas · Matplotlib · TensorFlow · Keras · TensorBoard<br>
